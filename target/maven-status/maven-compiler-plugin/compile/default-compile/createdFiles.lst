@@ -1,0 +1,5 @@
+service\ProductService.class
+util\HibernateUtil.class
+entity\Product.class
+main\App.class
+dao\ProductDAO.class
